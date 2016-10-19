@@ -2,7 +2,7 @@
 1. add this class into your project
 the likely procedure may be:
 *add*
-_add existing file_
+__add existing file__
 # choose the three files, which are DICOMViewerWidget.cpp,DICOMViewerWidget.h and DICOMViewerWidget.ui
 2.instance an object of this class
 firstly include the head file by inserting "#include "DICOMViewerWidget.h"" in the head file of your project, then instance the object

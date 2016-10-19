@@ -1,8 +1,8 @@
 #It's very simple to use this class, which can be described as the following three steps:
 1. add this class into your project
 the likely procedure may be:
-*add
-#  add existing file
+*add*
+_add existing file_
 # choose the three files, which are DICOMViewerWidget.cpp,DICOMViewerWidget.h and DICOMViewerWidget.ui
 2.instance an object of this class
 firstly include the head file by inserting "#include "DICOMViewerWidget.h"" in the head file of your project, then instance the object

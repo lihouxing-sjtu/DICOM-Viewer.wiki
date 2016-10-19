@@ -6,5 +6,4 @@ __*add*__ ->__*add existing files*__->__*choose the three files*__, which are DI
 firstly include the head file by inserting __"#include "DICOMViewerWidget.h""__ in the head file of your project, then instance the object
 
     DICOMViewerWidget* viewWidget;
-
     viewWidget = new DICOMViewerWidget(this);

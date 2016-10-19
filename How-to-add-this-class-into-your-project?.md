@@ -3,6 +3,8 @@
 the likely procedure may be:
 __*add*__ ->__*add existing files*__->__*choose the three files*__, which are DICOMViewerWidget.cpp,DICOMViewerWidget.h and DICOMViewerWidget.ui
 2. instance an object of this class
-firstly include the head file by inserting "#include "DICOMViewerWidget.h"" in the head file of your project, then instance the object
+firstly include the head file by inserting __"#include "DICOMViewerWidget.h""__ in the head file of your project, then instance the object
+
     DICOMViewerWidget* viewWidget;
+
     viewWidget = new DICOMViewerWidget(this);
